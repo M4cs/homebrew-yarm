@@ -36,6 +36,10 @@ class Yarm < Formula
   depends_on arch: :arm64
 
   def install
+    # Brew's superenv strips `-arch arm64e` by default — without this opt-in,
+    # the resulting libyarm.dylib is arm64-only and cannot inject into Apple's
+    # platform binaries (which are arm64e on Apple Silicon).
+    ENV.permit_arch_flags
     system "make", "PREFIX=#{prefix}", "install"
   end
 
