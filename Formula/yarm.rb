@@ -24,9 +24,10 @@ class Yarm < Formula
   # No stable release yet — uncomment + fill from CI output after the first
   # `git tag v0.1.0 && git push --tags` in the main repo.
   #
-  # url "https://github.com/M4cs/yarm/archive/refs/tags/v0.1.0.tar.gz"
-  # sha256 "<computed by .github/workflows/release.yml>"
-  # version "0.1.0"
+  url "https://github.com/M4cs/yarm/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "e3f2c84cdba9c38ceda53fb5888147b421068066a447b47b668ef268a30ba975"
+  version "0.1.0"
+
 
   head "https://github.com/M4cs/yarm.git", branch: "main"
 
